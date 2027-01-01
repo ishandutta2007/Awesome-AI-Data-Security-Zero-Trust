@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1200" height="320" fill="url(#grid)" rx="16"/>
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;175;210" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Zero-Trust Flow Lines (Background) -->
+  <path d="M 60 255 Q 320 205 600 255 T 1140 255" fill="none" stroke="url(#accentGrad)" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 60 65 Q 360 105 660 65 T 1140 65" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="48" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Content (Higher Paint Order) -->
+  <!-- Shield / Zero-Trust Icon -->
+  <g transform="translate(72, 92)">
+    <path d="M40 0 L76 14 V44 C76 68 60 88 40 96 C20 88 4 68 4 44 V14 Z" fill="#0F172A" stroke="url(#accentGrad)" stroke-width="2.5"/>
+    <rect x="30" y="42" width="20" height="18" rx="3" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
+    <path d="M34 42 V35 A6 6 0 0 1 46 35 V42" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
+    <circle cx="40" cy="51" r="2.2" fill="#C084FC"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="176" y="132" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+    Awesome AI Data Security &amp; Zero Trust
+  </text>
+  <text x="176" y="170" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1">
+    Curated SaaS Platforms &amp; Open-Source Projects for DSPM, RAG Authorization &amp; WORM Vaults
+  </text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(176, 198)" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600">
+    <g>
+      <rect x="0" y="0" width="142" height="30" rx="15" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="71" y="20" text-anchor="middle" fill="#38BDF8">Zero-Trust DSPM</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(156, 0)">
+      <rect x="0" y="0" width="166" height="30" rx="15" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="83" y="20" text-anchor="middle" fill="#818CF8">RAG ReBAC / ABAC</text>
+      <animateTransform attributeName="transform" type="translate" values="156,0; 156,-3; 156,0" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(336, 0)">
+      <rect x="0" y="0" width="156" height="30" rx="15" fill="#1E293B" stroke="#C084FC" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="78" y="20" text-anchor="middle" fill="#C084FC">WORM Immutability</text>
+      <animateTransform attributeName="transform" type="translate" values="336,0; 336,-3; 336,0" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(506, 0)">
+      <rect x="0" y="0" width="154" height="30" rx="15" fill="#1E293B" stroke="#34D399" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="77" y="20" text-anchor="middle" fill="#34D399">Agentic AI Identity</text>
+      <animateTransform attributeName="transform" type="translate" values="506,0; 506,-3; 506,0" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>

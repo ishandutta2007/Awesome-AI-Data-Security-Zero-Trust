@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome AI Data Security & Zero Trust Banner" width="100%"/>
+</p>
+
 # Awesome AI Data Security & Zero Trust
 
 ## Top AI Data Security, DSPM & Zero-Trust RAG Ecosystem
