@@ -168,8 +168,16 @@ Star the repo if you find it useful!
 
 ---
 
-
-
 **Made for security architects, data engineers, IAM specialists, and open-source builders.**  
 
 Let's make enterprise AI data pipelines verifiable, least-privilege, and zero-trust by default.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Data-Security-Zero-Trust&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Data-Security-Zero-Trust&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Data Security & Zero Trust**! If this curated list helps you build more secure, least-privilege AI systems, please **star, fork, and share** the repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007) — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
