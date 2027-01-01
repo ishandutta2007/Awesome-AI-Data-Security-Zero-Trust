@@ -1,18 +1,12 @@
-# Awesome-AI-Data-Security-Zero-Trust
+# Awesome AI Data Security & Zero Trust
 
-## Top AI Data Security & Zero Trust Ecosystem
+## Top AI Data Security, DSPM & Zero-Trust RAG Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Zero-Trust AI Data Governance, Fine-Grained RAG Authorization, Immutable Vaults & DSPM*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Zero-Trust AI Data Governance, Fine-Grained RAG Authorization (ReBAC/ABAC), Immutable WORM Vaults & Data Security Posture Management (DSPM)*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Data Security & Zero Trust**. These tools enforce least-privilege access control across RAG vector stores and AI agents, classify sensitive training and inference datasets, protect backup and agent memory states with WORM immutability, and continuously audit data security posture.
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Data Security & Zero Trust**. These tools enforce least-privilege access control across RAG vector databases and AI agents, classify sensitive LLM training and inference datasets, protect backup and agent memory states with WORM immutability, and continuously audit cloud data security posture (DSPM).
 
 
 
