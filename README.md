@@ -65,111 +65,68 @@ The global AI data security, DSPM, and zero-trust data governance market is esti
 
 ## Open-Source GitHub Projects
 
-
-
-- **[OpenFGA](https://github.com/openfga/openfga)**  
-
-  CNCF-incubating, Zanzibar-inspired fine-grained authorization engine combining ReBAC and ABAC to enforce document-level zero-trust permissions inside RAG pipelines and AI agents.
-
-
-
-- **[Cerbos](https://github.com)**  
-
-  Stateless, self-hosted Policy Decision Point (PDP) enabling context-aware RBAC and ABAC authorization checks so AI agents strictly inherit user-level data entitlements at retrieval time.
-
-
-
-- **[Open Policy Agent (OPA)](https://github.com)**  
-
-  General-purpose open-source policy-as-code engine (Rego) used to enforce zero-trust authorization, data filtering, and tool-execution guardrails across microservices and AI gateways.
-
-
-
-- **[SpiceDB](https://github.com)**  
-
-  Open-source, horizontally scalable permissions database inspired by Google Zanzibar for computing real-time access control lists across massive RAG knowledge graphs.
-
-
-
-- **[Octelium](https://octelium.com/solutions/agentic-ai-secure-access-zero-trust)**  
-
-  Free, open-source self-hosted zero-trust access platform giving AI agents dedicated identities, secretless credential injection, and CEL/OPA L7 authorization per tool call and inference request.
-
-
-
-- **[MinIO](https://github.com)**  
-
+- **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance open-source S3-compatible object storage supporting hardware-enforced WORM object locking, bucket immutability, and KMS encryption for zero-trust AI data lakes and backups.
 
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  Open-source identity and access management (IAM) platform providing OAuth2/OIDC token exchange, fine-grained authorization services, and MFA enforcement.
 
-
-- **[Restic](https://github.com)**  
-
+- **[Restic](https://github.com/restic/restic)** [![GitHub stars](https://img.shields.io/github/stars/restic/restic?style=social&color=white)](https://github.com/restic/restic/stargazers)  
   Fast, encrypted open-source backup program supporting append-only repositories and immutable object-lock backends to guarantee tamper-proof recovery points.
 
-
-
-- **[OpenZiti](https://github.com)**  
-
-  Programmable open-source zero-trust network overlay embedding mTLS, identity-first routing, and micro-segmentation directly into AI applications, vector databases, and inference endpoints.
-
-
-
-- **[SPIFFE / SPIRE](https://github.com)**  
-
-  CNCF open-source workload identity framework issuing short-lived cryptographic SVIDs so AI agents, MCP servers, and data pipelines authenticate without static secrets.
-
-
-
-- **[OpenMetadata](https://github.com)**  
-
-  Open-source metadata, data lineage, and governance platform featuring automated spaCy-based PII classification and role-based access policies across 80+ data connectors.
-
-
-
-- **[Microsoft Presidio](https://github.com)**  
-
-  Open-source PII/PHI detection and anonymization framework used to redact and mask sensitive fields at retrieval and ingestion time in zero-trust RAG architectures.
-
-
-
-- **[Gandiva xSPM](https://github.com/h4r5h1t/gandiva-xspm)**  
-
-  Open-source Extended Security Posture Management (xSPM) platform scanning multi-cloud storage, containers, and Kubernetes clusters for data exposure and posture misconfigurations.
-
-
-
-- **[OpenCSPM](https://github.com/opencspm/opencspm)**  
-
-  Graph-backed open-source cloud security posture management engine that evaluates asset inventories and IAM relationships against customizable compliance control packs.
-
-
-
-- **[Apache Ranger](https://github.com)**  
-
-  Comprehensive open-source framework for fine-grained, column-level, and row-level authorization and dynamic data masking across enterprise data lakes and analytics engines.
-
-
-
-- **[HashiCorp Vault](https://github.com)**  
-
+- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
   Industry-standard open-source secrets management and encryption-as-a-service platform providing dynamic, short-lived database credentials and envelope encryption for AI workloads.
 
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+  Open-source zero-trust infrastructure access platform providing identity-based, short-lived certificate access to databases, Kubernetes clusters, and AI compute nodes.
 
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Open-source metadata, data lineage, and governance platform featuring automated spaCy-based PII classification and role-based access policies across 80+ data connectors.
 
-### Additional Strong Open-Source Options
+- **[BorgBackup](https://github.com/borgbackup/borg)** [![GitHub stars](https://img.shields.io/github/stars/borgbackup/borg?style=social&color=white)](https://github.com/borgbackup/borg/stargazers)  
+  Deduplicating, authenticated, and append-only encrypted backup solution with immutable server-side enforcement for AI training datasets and model checkpoints.
 
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+  Open-source PII/PHI detection and anonymization framework used to redact and mask sensitive fields at retrieval and ingestion time in zero-trust RAG architectures.
 
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+  General-purpose open-source policy-as-code engine (Rego) used to enforce zero-trust authorization, data filtering, and tool-execution guardrails across microservices and AI gateways.
 
-- **[Keycloak](https://github.com)** for open-source identity and access management (IAM), OAuth2/OIDC token exchange, and MFA enforcement.
+- **[SpiceDB](https://github.com/authzed/spicedb)** [![GitHub stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
+  Open-source, horizontally scalable permissions database inspired by Google Zanzibar for computing real-time access control lists across massive RAG knowledge graphs.
 
-- **[Permit.io OPAL](https://github.com)** for real-time policy and data updates synchronizing OPA and Cedar engines across distributed AI services.
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+  CNCF-incubating, Zanzibar-inspired fine-grained authorization engine combining ReBAC and ABAC to enforce document-level zero-trust permissions inside RAG pipelines and AI agents.
 
-- **[Cedar Policy (AWS)](https://github.com)** for expressive, formally verifiable authorization policies governing AI agent permissions and resource access.
+- **[Permit.io OPAL](https://github.com/permitio/opal)** [![GitHub stars](https://img.shields.io/github/stars/permitio/opal?style=social&color=white)](https://github.com/permitio/opal/stargazers)  
+  Real-time policy and data administration layer synchronizing OPA and Cedar engines across distributed AI services and RAG microservices.
 
-- **[BorgBackup](https://github.com)** for deduplicating, authenticated, and append-only encrypted backups with immutable server-side enforcement.
+- **[Cerbos](https://github.com/cerbos/cerbos)** [![GitHub stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
+  Stateless, self-hosted Policy Decision Point (PDP) enabling context-aware RBAC and ABAC authorization checks so AI agents strictly inherit user-level data entitlements at retrieval time.
 
-- **[Angry Data Scanner](https://github.com)** for cross-platform open-source discovery of unencrypted PII, PCI-DSS, and sensitive files across storage buckets.
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+  Programmable open-source zero-trust network overlay embedding mTLS, identity-first routing, and micro-segmentation directly into AI applications, vector databases, and inference endpoints.
+
+- **[Octelium](https://github.com/octelium/octelium)** [![GitHub stars](https://img.shields.io/github/stars/octelium/octelium?style=social&color=white)](https://github.com/octelium/octelium/stargazers)  
+  Free, open-source self-hosted zero-trust access platform giving AI agents dedicated identities, secretless credential injection, and CEL/OPA L7 authorization per tool call and inference request.
+
+- **[HashiCorp Boundary](https://github.com/hashicorp/boundary)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
+  Open-source zero-trust identity-based access management solution for securing dynamic hosts, databases, and AI inference endpoints without managing SSH keys or VPNs.
+
+- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+  CNCF open-source workload identity framework issuing short-lived cryptographic SVIDs so AI agents, MCP servers, and data pipelines authenticate without static secrets.
+
+- **[Cedar Policy (AWS)](https://github.com/cedar-policy/cedar)** [![GitHub stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white)](https://github.com/cedar-policy/cedar/stargazers)  
+  Expressive, formally verifiable authorization policy language and engine governing AI agent permissions and fine-grained resource access.
+
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+  Comprehensive open-source framework for fine-grained, column-level, and row-level authorization and dynamic data masking across enterprise data lakes and analytics engines.
+
+- **[OpenCSPM](https://github.com/opencspm/opencspm)** [![GitHub stars](https://img.shields.io/github/stars/opencspm/opencspm?style=social&color=white)](https://github.com/opencspm/opencspm/stargazers)  
+  Graph-backed open-source cloud security posture management engine that evaluates asset inventories and IAM relationships against customizable compliance control packs.
+
+- **[Gandiva xSPM](https://github.com/h4r5h1t/gandiva-xspm)** [![GitHub stars](https://img.shields.io/github/stars/h4r5h1t/gandiva-xspm?style=social&color=white)](https://github.com/h4r5h1t/gandiva-xspm/stargazers)  
+  Open-source Extended Security Posture Management (xSPM) platform scanning multi-cloud storage, containers, and Kubernetes clusters for data exposure and posture misconfigurations.
 
 
 
