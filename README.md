@@ -26,23 +26,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI data security, DSPM, and zero-trust data governance market is estimated at **$12B–$18B+ annually** and growing rapidly as enterprises secure RAG pipelines, vector stores, and agentic AI workflows. The sector is **moderately fragmented**, featuring a mix of multi-billion-dollar cyber-resilience incumbents (Cohesity, Rubrik, Varonis), hyper-growth AI-native DSPM leaders (Cyera), and specialized startups undergoing active consolidation (e.g., Veeam acquiring Securiti, ServiceNow acquiring Veza).
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +59,7 @@ The global AI data security, DSPM, and zero-trust data governance market is esti
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance open-source S3-compatible object storage supporting hardware-enforced WORM object locking, bucket immutability, and KMS encryption for zero-trust AI data lakes and backups.
@@ -132,7 +130,7 @@ The global AI data security, DSPM, and zero-trust data governance market is esti
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -150,7 +148,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
