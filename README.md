@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cohesity AI Safety, Zero-Trust Data Security & Immutability Controls](https://www.cohesity.com/glossary/zero-trust-data-security/)**  
-
-  Enterprise zero-trust data security and cyber resilience platform combining WORM-locked immutable snapshots, FortKnox air-gapped vaulting, quorum authorization, DSPM, and RBAC-enforced RAG governance (Cohesity Gaia).
-
-
-
-- **[Rubrik Security Cloud](https://rubrik.com)**  
-
-  Zero-trust data security platform offering immutable append-only backups, AI-powered threat hunting, sensitive data discovery, and deterministic clean recovery points across hybrid cloud and AI workloads.
-
-
-
-- **[Cyera](https://cyera.io)**  
-
-  AI-native Data Security Posture Management (DSPM) platform that continuously discovers, classifies, and enforces zero-trust access controls over sensitive data feeding enterprise LLMs and vector databases.
-
-
-
-- **[Varonis](https://varonis.com)**  
-
-  Automated data security platform that maps user and AI copilot permissions, detects overexposed sensitive files, enforces least-privilege access, and monitors anomalous data behavior.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  AI-augmented data intelligence and DSPM platform providing automated data discovery, privacy governance, AI data lineage, and risk remediation across structured and unstructured stores.
-
-
-
-- **[Securiti (Data Command Center)](https://securiti.ai)**  
-
-  Unified Data + AI security and governance platform providing DSPM, privacy automation, inline GenAI firewalls, and contextual retrieval-time access controls for RAG systems.
-
-
-
-- **[Nightfall AI](https://nightfall.ai)**  
-
-  AI-native Data Loss Prevention (DLP) platform using deep-learning detectors to discover, classify, and redact PII, credentials, and sensitive IP across LLM APIs and SaaS ecosystems.
-
-
-
-- **[Veza](https://veza.com)**  
-
-  Identity-first Data Security and Access Governance platform visualizing effective permissions across humans, non-human identities, AI agents, and cloud data stores to enforce least privilege.
-
-
-
-- **[Symmetry Systems (DataGuard)](https://symmetry-systems.com)**  
-
-  Data-centric security and DSPM platform mapping identity-to-data relationships, object-level permissions, and blast-radius exposure across cloud data lakes and AI pipelines.
-
-
-
-- **[Concentric AI](https://concentric.ai)**  
-
-  Autonomous semantic data security and DSPM solution that discovers business-critical unstructured data, identifies over-permissioned shares, and remediates exposure risks before AI ingestion.
+| Product | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Cohesity AI Safety, Zero-Trust Data Security & Immutability Controls](https://www.cohesity.com/glossary/zero-trust-data-security/)** | Enterprise zero-trust data security and cyber resilience platform combining WORM-locked immutable snapshots, FortKnox air-gapped vaulting, quorum authorization, DSPM, and RBAC-enforced RAG governance (Cohesity Gaia). | From ~$29,000/yr (10 BETB DPaaS bundle) | 30-day free trial for cloud-managed DPaaS |
+| **[Rubrik Security Cloud](https://rubrik.com)** | Zero-trust data security platform offering immutable append-only backups, AI-powered threat hunting, sensitive data discovery, and deterministic clean recovery points across hybrid cloud and AI workloads. | From ~$30,000/yr (Foundation edition, per TB) | Scoped sandbox trial (M365 / cloud-native) via sales |
+| **[Cyera](https://cyera.io)** | AI-native Data Security Posture Management (DSPM) platform that continuously discovers, classifies, and enforces zero-trust access controls over sensitive data feeding enterprise LLMs and vector databases. | From ~$50,000/yr (25 TB environment) | Guided PoC & risk assessment via sales |
+| **[Varonis](https://varonis.com)** | Automated data security platform that maps user and AI copilot permissions, detects overexposed sensitive files, enforces least-privilege access, and monitors anomalous data behavior. | From ~$15,000/yr (modular per-user / data store) | Free Data Risk Assessment (read-only scan) |
+| **[BigID](https://bigid.com)** | AI-augmented data intelligence and DSPM platform providing automated data discovery, privacy governance, AI data lineage, and risk remediation across structured and unstructured stores. | From ~$35,000/yr (Express tier, per data source) | Free risk assessment & guided PoC environment |
+| **[Securiti (Data Command Center)](https://securiti.ai)** | Unified Data + AI security and governance platform providing DSPM, privacy automation, inline GenAI firewalls, and contextual retrieval-time access controls for RAG systems. | From ~$30,000/yr (modular per-user / volume) | Guided sandbox evaluation & PoC via sales |
+| **[Nightfall AI](https://nightfall.ai)** | AI-native Data Loss Prevention (DLP) platform using deep-learning detectors to discover, classify, and redact PII, credentials, and sensitive IP across LLM APIs and SaaS ecosystems. | From ~$25,000/yr (Foundation tier, per user) | 7-day Proof of Value (POV) / AWS Marketplace trial |
+| **[Veza](https://veza.com)** | Identity-first Data Security and Access Governance platform visualizing effective permissions across humans, non-human identities, AI agents, and cloud data stores to enforce least privilege. | From ~$30,000/yr (per identity & data store) | Guided trial & PoC deployment via sales |
+| **[Symmetry Systems (DataGuard)](https://symmetry-systems.com)** | Data-centric security and DSPM platform mapping identity-to-data relationships, object-level permissions, and blast-radius exposure across cloud data lakes and AI pipelines. | From ~$25,000/yr (per cloud data repository) | Live read-only Data Risk Assessment trial |
+| **[Concentric AI](https://concentric.ai)** | Autonomous semantic data security and DSPM solution that discovers business-critical unstructured data, identifies over-permissioned shares, and remediates exposure risks before AI ingestion. | From ~$25,000/yr (per monitored TB) | Structured Proof of Value (POV) on live data |
 
 
 
