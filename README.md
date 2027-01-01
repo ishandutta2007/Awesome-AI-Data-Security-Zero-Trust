@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI data security, DSPM, and zero-trust data governance market is estimated at **$12B–$18B+ annually** and growing rapidly as enterprises secure RAG pipelines, vector stores, and agentic AI workflows. The sector is **moderately fragmented**, featuring a mix of multi-billion-dollar cyber-resilience incumbents (Cohesity, Rubrik, Varonis), hyper-growth AI-native DSPM leaders (Cyera), and specialized startups undergoing active consolidation (e.g., Veeam acquiring Securiti, ServiceNow acquiring Veza).
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
