@@ -1,131 +1,259 @@
 # Awesome-AI-Data-Security-Zero-Trust
 
-# Top AI Data Security & Zero Trust Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Zero-Trust AI Data Governance, Fine-Grained RAG Authorization, Immutable Vaults & DSPM*  
-**Last updated: January 2027**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Data Security & Zero Trust**. These tools enforce least-privilege access control across RAG vector stores and AI agents, classify sensitive training and inference datasets, protect backup and agent memory states with WORM immutability, and continuously audit data security posture.
-
-**Examples** include Cohesity AI Safety, Zero-Trust Data Security & Immutability Controls, Rubrik Security Cloud, Cyera, Varonis, BigID, Securiti, Nightfall AI, Veza, Symmetry Systems, and Concentric AI (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, relationship-based access control (ReBAC) for RAG pipelines, policy-as-code authorization engines, secretless zero-trust proxies, immutable object storage, and open-source DSPM/CSPM — ideal for security architects, data engineers, and DevSecOps teams building zero-trust AI infrastructure.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Cohesity AI Safety, Zero-Trust Data Security & Immutability Controls](https://www.cohesity.com/glossary/zero-trust-data-security/)**  
-  Enterprise zero-trust data security and cyber resilience platform combining WORM-locked immutable snapshots, FortKnox air-gapped vaulting, quorum authorization, DSPM, and RBAC-enforced RAG governance (Cohesity Gaia).
-
-- **[Rubrik Security Cloud](https://rubrik.com)**  
-  Zero-trust data security platform offering immutable append-only backups, AI-powered threat hunting, sensitive data discovery, and deterministic clean recovery points across hybrid cloud and AI workloads.
-
-- **[Cyera](https://cyera.io)**  
-  AI-native Data Security Posture Management (DSPM) platform that continuously discovers, classifies, and enforces zero-trust access controls over sensitive data feeding enterprise LLMs and vector databases.
-
-- **[Varonis](https://varonis.com)**  
-  Automated data security platform that maps user and AI copilot permissions, detects overexposed sensitive files, enforces least-privilege access, and monitors anomalous data behavior.
-
-- **[BigID](https://bigid.com)**  
-  AI-augmented data intelligence and DSPM platform providing automated data discovery, privacy governance, AI data lineage, and risk remediation across structured and unstructured stores.
-
-- **[Securiti (Data Command Center)](https://securiti.ai)**  
-  Unified Data + AI security and governance platform providing DSPM, privacy automation, inline GenAI firewalls, and contextual retrieval-time access controls for RAG systems.
-
-- **[Nightfall AI](https://nightfall.ai)**  
-  AI-native Data Loss Prevention (DLP) platform using deep-learning detectors to discover, classify, and redact PII, credentials, and sensitive IP across LLM APIs and SaaS ecosystems.
-
-- **[Veza](https://veza.com)**  
-  Identity-first Data Security and Access Governance platform visualizing effective permissions across humans, non-human identities, AI agents, and cloud data stores to enforce least privilege.
-
-- **[Symmetry Systems (DataGuard)](https://symmetry-systems.com)**  
-  Data-centric security and DSPM platform mapping identity-to-data relationships, object-level permissions, and blast-radius exposure across cloud data lakes and AI pipelines.
-
-- **[Concentric AI](https://concentric.ai)**  
-  Autonomous semantic data security and DSPM solution that discovers business-critical unstructured data, identifies over-permissioned shares, and remediates exposure risks before AI ingestion.
-
-
-## Open-Source GitHub Projects
-
-- **[OpenFGA](https://github.com/openfga/openfga)**  
-  CNCF-incubating, Zanzibar-inspired fine-grained authorization engine combining ReBAC and ABAC to enforce document-level zero-trust permissions inside RAG pipelines and AI agents.
-
-- **[Cerbos](https://github.com)**  
-  Stateless, self-hosted Policy Decision Point (PDP) enabling context-aware RBAC and ABAC authorization checks so AI agents strictly inherit user-level data entitlements at retrieval time.
-
-- **[Open Policy Agent (OPA)](https://github.com)**  
-  General-purpose open-source policy-as-code engine (Rego) used to enforce zero-trust authorization, data filtering, and tool-execution guardrails across microservices and AI gateways.
-
-- **[SpiceDB](https://github.com)**  
-  Open-source, horizontally scalable permissions database inspired by Google Zanzibar for computing real-time access control lists across massive RAG knowledge graphs.
-
-- **[Octelium](https://octelium.com/solutions/agentic-ai-secure-access-zero-trust)**  
-  Free, open-source self-hosted zero-trust access platform giving AI agents dedicated identities, secretless credential injection, and CEL/OPA L7 authorization per tool call and inference request.
-
-- **[MinIO](https://github.com)**  
-  High-performance open-source S3-compatible object storage supporting hardware-enforced WORM object locking, bucket immutability, and KMS encryption for zero-trust AI data lakes and backups.
-
-- **[Restic](https://github.com)**  
-  Fast, encrypted open-source backup program supporting append-only repositories and immutable object-lock backends to guarantee tamper-proof recovery points.
-
-- **[OpenZiti](https://github.com)**  
-  Programmable open-source zero-trust network overlay embedding mTLS, identity-first routing, and micro-segmentation directly into AI applications, vector databases, and inference endpoints.
-
-- **[SPIFFE / SPIRE](https://github.com)**  
-  CNCF open-source workload identity framework issuing short-lived cryptographic SVIDs so AI agents, MCP servers, and data pipelines authenticate without static secrets.
-
-- **[OpenMetadata](https://github.com)**  
-  Open-source metadata, data lineage, and governance platform featuring automated spaCy-based PII classification and role-based access policies across 80+ data connectors.
-
-- **[Microsoft Presidio](https://github.com)**  
-  Open-source PII/PHI detection and anonymization framework used to redact and mask sensitive fields at retrieval and ingestion time in zero-trust RAG architectures.
-
-- **[Gandiva xSPM](https://github.com/h4r5h1t/gandiva-xspm)**  
-  Open-source Extended Security Posture Management (xSPM) platform scanning multi-cloud storage, containers, and Kubernetes clusters for data exposure and posture misconfigurations.
-
-- **[OpenCSPM](https://github.com/opencspm/opencspm)**  
-  Graph-backed open-source cloud security posture management engine that evaluates asset inventories and IAM relationships against customizable compliance control packs.
-
-- **[Apache Ranger](https://github.com)**  
-  Comprehensive open-source framework for fine-grained, column-level, and row-level authorization and dynamic data masking across enterprise data lakes and analytics engines.
-
-- **[HashiCorp Vault](https://github.com)**  
-  Industry-standard open-source secrets management and encryption-as-a-service platform providing dynamic, short-lived database credentials and envelope encryption for AI workloads.
-
-### Additional Strong Open-Source Options
-
-- **[Keycloak](https://github.com)** for open-source identity and access management (IAM), OAuth2/OIDC token exchange, and MFA enforcement.
-- **[Permit.io OPAL](https://github.com)** for real-time policy and data updates synchronizing OPA and Cedar engines across distributed AI services.
-- **[Cedar Policy (AWS)](https://github.com)** for expressive, formally verifiable authorization policies governing AI agent permissions and resource access.
-- **[BorgBackup](https://github.com)** for deduplicating, authenticated, and append-only encrypted backups with immutable server-side enforcement.
-- **[Angry Data Scanner](https://github.com)** for cross-platform open-source discovery of unencrypted PII, PCI-DSS, and sensitive files across storage buckets.
-
-**Frameworks for building custom systems**: Combine **OpenFGA** or **Cerbos** (retrieval-time ReBAC/ABAC) with **Octelium** + **SPIFFE/SPIRE** (secretless zero-trust agent identity), **Microsoft Presidio** (dynamic field masking), and **MinIO Object Lock** (WORM immutability) for end-to-end zero-trust AI data security.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Zero-trust AI data architectures require enforcing authorization at retrieval time (not just ingestion), pairing WORM immutability with multi-party quorum controls, and maintaining continuous audit logs.
-- Self-hosted open-source solutions require proper KMS key management, mTLS configuration, and ongoing security hardening.
-
----
-
-**Made for security architects, data engineers, IAM specialists, and open-source builders.**  
+## Top AI Data Security & Zero Trust Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on Zero-Trust AI Data Governance, Fine-Grained RAG Authorization, Immutable Vaults & DSPM*  
+
+**Last updated: January 2027**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Data Security & Zero Trust**. These tools enforce least-privilege access control across RAG vector stores and AI agents, classify sensitive training and inference datasets, protect backup and agent memory states with WORM immutability, and continuously audit data security posture.
+
+
+
+**Examples** include Cohesity AI Safety, Zero-Trust Data Security & Immutability Controls, Rubrik Security Cloud, Cyera, Varonis, BigID, Securiti, Nightfall AI, Veza, Symmetry Systems, and Concentric AI (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, relationship-based access control (ReBAC) for RAG pipelines, policy-as-code authorization engines, secretless zero-trust proxies, immutable object storage, and open-source DSPM/CSPM — ideal for security architects, data engineers, and DevSecOps teams building zero-trust AI infrastructure.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Cohesity AI Safety, Zero-Trust Data Security & Immutability Controls](https://www.cohesity.com/glossary/zero-trust-data-security/)**  
+
+  Enterprise zero-trust data security and cyber resilience platform combining WORM-locked immutable snapshots, FortKnox air-gapped vaulting, quorum authorization, DSPM, and RBAC-enforced RAG governance (Cohesity Gaia).
+
+
+
+- **[Rubrik Security Cloud](https://rubrik.com)**  
+
+  Zero-trust data security platform offering immutable append-only backups, AI-powered threat hunting, sensitive data discovery, and deterministic clean recovery points across hybrid cloud and AI workloads.
+
+
+
+- **[Cyera](https://cyera.io)**  
+
+  AI-native Data Security Posture Management (DSPM) platform that continuously discovers, classifies, and enforces zero-trust access controls over sensitive data feeding enterprise LLMs and vector databases.
+
+
+
+- **[Varonis](https://varonis.com)**  
+
+  Automated data security platform that maps user and AI copilot permissions, detects overexposed sensitive files, enforces least-privilege access, and monitors anomalous data behavior.
+
+
+
+- **[BigID](https://bigid.com)**  
+
+  AI-augmented data intelligence and DSPM platform providing automated data discovery, privacy governance, AI data lineage, and risk remediation across structured and unstructured stores.
+
+
+
+- **[Securiti (Data Command Center)](https://securiti.ai)**  
+
+  Unified Data + AI security and governance platform providing DSPM, privacy automation, inline GenAI firewalls, and contextual retrieval-time access controls for RAG systems.
+
+
+
+- **[Nightfall AI](https://nightfall.ai)**  
+
+  AI-native Data Loss Prevention (DLP) platform using deep-learning detectors to discover, classify, and redact PII, credentials, and sensitive IP across LLM APIs and SaaS ecosystems.
+
+
+
+- **[Veza](https://veza.com)**  
+
+  Identity-first Data Security and Access Governance platform visualizing effective permissions across humans, non-human identities, AI agents, and cloud data stores to enforce least privilege.
+
+
+
+- **[Symmetry Systems (DataGuard)](https://symmetry-systems.com)**  
+
+  Data-centric security and DSPM platform mapping identity-to-data relationships, object-level permissions, and blast-radius exposure across cloud data lakes and AI pipelines.
+
+
+
+- **[Concentric AI](https://concentric.ai)**  
+
+  Autonomous semantic data security and DSPM solution that discovers business-critical unstructured data, identifies over-permissioned shares, and remediates exposure risks before AI ingestion.
+
+
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[OpenFGA](https://github.com/openfga/openfga)**  
+
+  CNCF-incubating, Zanzibar-inspired fine-grained authorization engine combining ReBAC and ABAC to enforce document-level zero-trust permissions inside RAG pipelines and AI agents.
+
+
+
+- **[Cerbos](https://github.com)**  
+
+  Stateless, self-hosted Policy Decision Point (PDP) enabling context-aware RBAC and ABAC authorization checks so AI agents strictly inherit user-level data entitlements at retrieval time.
+
+
+
+- **[Open Policy Agent (OPA)](https://github.com)**  
+
+  General-purpose open-source policy-as-code engine (Rego) used to enforce zero-trust authorization, data filtering, and tool-execution guardrails across microservices and AI gateways.
+
+
+
+- **[SpiceDB](https://github.com)**  
+
+  Open-source, horizontally scalable permissions database inspired by Google Zanzibar for computing real-time access control lists across massive RAG knowledge graphs.
+
+
+
+- **[Octelium](https://octelium.com/solutions/agentic-ai-secure-access-zero-trust)**  
+
+  Free, open-source self-hosted zero-trust access platform giving AI agents dedicated identities, secretless credential injection, and CEL/OPA L7 authorization per tool call and inference request.
+
+
+
+- **[MinIO](https://github.com)**  
+
+  High-performance open-source S3-compatible object storage supporting hardware-enforced WORM object locking, bucket immutability, and KMS encryption for zero-trust AI data lakes and backups.
+
+
+
+- **[Restic](https://github.com)**  
+
+  Fast, encrypted open-source backup program supporting append-only repositories and immutable object-lock backends to guarantee tamper-proof recovery points.
+
+
+
+- **[OpenZiti](https://github.com)**  
+
+  Programmable open-source zero-trust network overlay embedding mTLS, identity-first routing, and micro-segmentation directly into AI applications, vector databases, and inference endpoints.
+
+
+
+- **[SPIFFE / SPIRE](https://github.com)**  
+
+  CNCF open-source workload identity framework issuing short-lived cryptographic SVIDs so AI agents, MCP servers, and data pipelines authenticate without static secrets.
+
+
+
+- **[OpenMetadata](https://github.com)**  
+
+  Open-source metadata, data lineage, and governance platform featuring automated spaCy-based PII classification and role-based access policies across 80+ data connectors.
+
+
+
+- **[Microsoft Presidio](https://github.com)**  
+
+  Open-source PII/PHI detection and anonymization framework used to redact and mask sensitive fields at retrieval and ingestion time in zero-trust RAG architectures.
+
+
+
+- **[Gandiva xSPM](https://github.com/h4r5h1t/gandiva-xspm)**  
+
+  Open-source Extended Security Posture Management (xSPM) platform scanning multi-cloud storage, containers, and Kubernetes clusters for data exposure and posture misconfigurations.
+
+
+
+- **[OpenCSPM](https://github.com/opencspm/opencspm)**  
+
+  Graph-backed open-source cloud security posture management engine that evaluates asset inventories and IAM relationships against customizable compliance control packs.
+
+
+
+- **[Apache Ranger](https://github.com)**  
+
+  Comprehensive open-source framework for fine-grained, column-level, and row-level authorization and dynamic data masking across enterprise data lakes and analytics engines.
+
+
+
+- **[HashiCorp Vault](https://github.com)**  
+
+  Industry-standard open-source secrets management and encryption-as-a-service platform providing dynamic, short-lived database credentials and envelope encryption for AI workloads.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[Keycloak](https://github.com)** for open-source identity and access management (IAM), OAuth2/OIDC token exchange, and MFA enforcement.
+
+- **[Permit.io OPAL](https://github.com)** for real-time policy and data updates synchronizing OPA and Cedar engines across distributed AI services.
+
+- **[Cedar Policy (AWS)](https://github.com)** for expressive, formally verifiable authorization policies governing AI agent permissions and resource access.
+
+- **[BorgBackup](https://github.com)** for deduplicating, authenticated, and append-only encrypted backups with immutable server-side enforcement.
+
+- **[Angry Data Scanner](https://github.com)** for cross-platform open-source discovery of unencrypted PII, PCI-DSS, and sensitive files across storage buckets.
+
+
+
+**Frameworks for building custom systems**: Combine **OpenFGA** or **Cerbos** (retrieval-time ReBAC/ABAC) with **Octelium** + **SPIFFE/SPIRE** (secretless zero-trust agent identity), **Microsoft Presidio** (dynamic field masking), and **MinIO Object Lock** (WORM immutability) for end-to-end zero-trust AI data security.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
+2. Add/edit entries in `README.md` (follow existing format).
+
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+4. Submit PR with a short explanation.
+
+
+
+Star the repo if you find it useful!
+
+
+
+## Disclaimer
+
+
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+
+- Zero-trust AI data architectures require enforcing authorization at retrieval time (not just ingestion), pairing WORM immutability with multi-party quorum controls, and maintaining continuous audit logs.
+
+- Self-hosted open-source solutions require proper KMS key management, mTLS configuration, and ongoing security hardening.
+
+
+
+---
+
+
+
+**Made for security architects, data engineers, IAM specialists, and open-source builders.**  
+
 Let's make enterprise AI data pipelines verifiable, least-privilege, and zero-trust by default.
